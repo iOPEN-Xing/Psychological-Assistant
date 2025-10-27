@@ -1,0 +1,8 @@
+llm:
+  model_type: 'deepseek-ai/DeepSeek-V3'
+  model_url: 'https://api.siliconflow.cn/v1/'
+  api_key: 'sk-'
+admin:
+  username: 'admin'
+  password: 'admin@123'
+  name_nick: '系统管理员'
